@@ -1,0 +1,13 @@
+body {
+    margin: 0;
+    background-color: #e5e5e5;;
+}
+
+.title{
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.version{
+    text-align: right;
+}
